@@ -1,6 +1,7 @@
 Welcome to the Trip_Tracker wiki!
+This document is just a summary of the application and it's processes.
 
-SplashActivity.java opens is the first activity that opens the app. Followed by the UserLogin.java
+SplashActivity.java is the first activity that opens the app. Followed by the UserLogin.java
 
 UserLogin.java is where the user can either create a new profile or choose from an existing travel profile to record his/her trips. 
 
